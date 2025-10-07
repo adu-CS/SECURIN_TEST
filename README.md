@@ -3,6 +3,9 @@ Sawgger docs for the application:
 
 <img width="1321" height="652" alt="image" src="https://github.com/user-attachments/assets/37ae4ce1-f818-44f7-a9e1-7ff7da9d933b" />
 
+schema:
+<img width="1917" height="975" alt="image" src="https://github.com/user-attachments/assets/22bb20fb-abc9-4214-9144-889d87b68391" />
+
 GET /api/recipes
 
 List all recipes (paginated).
